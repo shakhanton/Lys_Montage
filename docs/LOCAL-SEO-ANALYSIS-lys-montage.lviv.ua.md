@@ -1,6 +1,6 @@
 # Local SEO Analysis — Lys Montage (`index.html`)
 
-Date: 2026-10-29 · Scope: local file `index.html` + repo docs (`docs/sources.md`, `deploy/nginx-lys-montage.conf`) · Live site: **not reachable** (see Critical #1)
+Date: 2026-10-29 · Scope: local file `index.html` + repo docs (`docs/sources.md`, `deploy/nginx-lys-montage.conf`) · Live site: https://lys-montage.lviv.ua/
 
 ## Local SEO Score: 20/100
 
@@ -11,7 +11,7 @@ Date: 2026-10-29 · Scope: local file `index.html` + repo docs (`docs/sources.md
 | Local on-page SEO | 20% | 50 | 10.0 | Good title, tel: links, area stated; H1 has no service/city; single page |
 | NAP consistency & citations | 15% | 20 | 3.0 | Name differs between site and Instagram; no citations found |
 | Local schema markup | 10% | 0 | 0.0 | No JSON-LD at all |
-| Local links & authority | 10% | 5 | 0.5 | Domain not registered; no local mentions found |
+| Local links & authority | 10% | 5 | 0.5 | No local mentions found |
 | **Total** | | | **20.3** | |
 
 The score is low mainly because the off-site layer (domain, GBP, reviews, citations) does not exist yet. The page itself is a reasonable starting point.
@@ -22,14 +22,9 @@ The score is low mainly because the off-site layer (domain, GBP, reviews, citati
 - **Vertical: Home Services.** Signals: plumbing, heating, heat pumps, warm floors, solar (СЕС), air conditioning; Instagram category "Plumbing service" (`docs/sources.md` §2).
 - Recommended schema subtype: `Plumber` + `HVACBusiness`.
 
-## Critical #1: the domain is not registered
+## Domain
 
-`deploy/nginx-lys-montage.conf` and `deploy/bootstrap.sh` use `lysmontage.com`. On 2026-10-29:
-
-- `dig` returns no A or NS records.
-- `whois lysmontage.com` returns `No match for domain "LYSMONTAGE.COM"`.
-
-Until a domain is registered and pointed at the server, Google cannot crawl or index anything, and the remaining recommendations have no effect. Anyone could also register this name first. Every absolute URL in the schema below depends on the final domain.
+The production domain is `lys-montage.lviv.ua` (served from GitHub Pages). Every absolute URL in the schema below uses it.
 
 ## GBP optimization checklist
 
@@ -41,7 +36,7 @@ Until a domain is registered and pointed at the server, Google cannot crawl or i
 | SAB setup (address hidden, service area = Львів + Львівська обл.) | — | Matches the confirmed geography; don't publish an address that isn't confirmed |
 | Photos | ⚠️ Available, unused | 7 sourced project photos plus the Instagram feed can go straight into GBP |
 | Business hours | ❌ Missing | Not confirmed anywhere. Ask Andriy; don't invent hours |
-| Website link | — | Once the domain exists, link GBP to the homepage (it's the only page) |
+| Website link | — | Link GBP to the homepage (it's the only page) |
 | Q&A | n/a | Put common questions on the website instead (Google is phasing out GBP Q&A) |
 
 ## Review health snapshot
@@ -83,7 +78,7 @@ Yelp, BBB and Thumbtack (the plugin's US defaults) aren't relevant for the Ukrai
 
 ## Local schema status: missing
 
-No JSON-LD is present. Ready-to-use block below. It uses only facts confirmed in `docs/sources.md`; `https://lysmontage.com/` is a placeholder until the real domain exists.
+No JSON-LD is present. Ready-to-use block below. It uses only facts confirmed in `docs/sources.md`; `https://lys-montage.lviv.ua/` is the production domain.
 
 Deliberately left out: `openingHoursSpecification` (hours not confirmed), `priceRange` (prices are kept off the site on purpose), `aggregateRating` (self-serving), `streetAddress` and `geo` (SAB with no confirmed address). Add a GBP `sameAs` link once the profile exists.
 
@@ -92,17 +87,17 @@ Deliberately left out: `openingHoursSpecification` (hours not confirmed), `price
 {
   "@context": "https://schema.org",
   "@type": ["Plumber", "HVACBusiness"],
-  "@id": "https://lysmontage.com/#business",
+  "@id": "https://lys-montage.lviv.ua/#business",
   "name": "Lys Montage",
   "alternateName": "Lys Montag",
   "description": "Продаж, монтаж та обслуговування систем опалення, сантехніки, сонячних електростанцій та кондиціонерів у Львові та Львівській області.",
-  "url": "https://lysmontage.com/",
+  "url": "https://lys-montage.lviv.ua/",
   "telephone": "+380686240827",
-  "logo": "https://lysmontage.com/assets/images/logo-lys.png",
+  "logo": "https://lys-montage.lviv.ua/assets/images/logo-lys.png",
   "image": [
-    "https://lysmontage.com/assets/images/project-warm-floor-hero.jpg",
-    "https://lysmontage.com/assets/images/project-boiler-room.jpg",
-    "https://lysmontage.com/assets/images/project-solar-dolobiv.jpg"
+    "https://lys-montage.lviv.ua/assets/images/project-warm-floor-hero.jpg",
+    "https://lys-montage.lviv.ua/assets/images/project-boiler-room.jpg",
+    "https://lys-montage.lviv.ua/assets/images/project-solar-dolobiv.jpg"
   ],
   "address": {
     "@type": "PostalAddress",

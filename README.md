@@ -22,7 +22,7 @@ docs/instagram-token-for-client.md — інструкція для власни�
 docs/sources.md          — реєстр джерел, фактів і походження фото
 docs/content-map.md      — палітра, структура секцій, тексти з прив'язкою до джерел
 docs/delivery-report.md  — результати перевірок і відомі обмеження
-docs/LOCAL-SEO-ANALYSIS-lysmontage.com.md — аудит локального SEO і план дій
+docs/LOCAL-SEO-ANALYSIS-lys-montage.lviv.ua.md — аудит локального SEO і план дій
 ```
 
 Згенероване синком (`assets/data/instagram.json`, `assets/instagram/`) у git не потрапляє — воно живе на сервері.

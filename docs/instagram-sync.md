@@ -158,19 +158,19 @@ journalctl -u lys-ig-sync.service -n 40 --no-pager
 ### 2.4. Домен і HTTPS
 
 Спершу в DNS домену зробити `A`-записи на IP сервера (для `@` і для `www`).
-Коли записи розійдуться (перевірка: `dig +short lysmontage.com`):
+Коли записи розійдуться (перевірка: `dig +short lys-montage.lviv.ua`):
 
 ```sh
-certbot --nginx --redirect -d lysmontage.com -d www.lysmontage.com
+certbot --nginx --redirect -d lys-montage.lviv.ua -d www.lys-montage.lviv.ua
 ```
 
 Certbot допише сертифікат і редирект HTTP → HTTPS у `/etc/nginx/sites-available/lys-montage`
 і поставить автопродовження. `deploy.sh` цей файл не перезаписує — оновлює лише
 правила сайту в `/etc/nginx/snippets/lys-montage-site.conf`. Адреси з `www` переадресовуються
-на `lysmontage.com`.
+на `lys-montage.lviv.ua`.
 
-Якщо домен інший, ніж `lysmontage.com`, замінити його в усіх файлах до першого деплою:
-`grep -rl lysmontage.com index.html robots.txt sitemap.xml deploy/`.
+Якщо домен інший, ніж `lys-montage.lviv.ua`, замінити його в усіх файлах до першого деплою:
+`grep -rl lys-montage.lviv.ua index.html robots.txt sitemap.xml deploy/`.
 
 ---
 

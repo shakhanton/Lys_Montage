@@ -102,7 +102,7 @@ cat <<'DONE'
      Подивитись лог:  journalctl -u lys-ig-sync.service -n 40 --no-pager
 
   2. Домен і HTTPS (коли A-запис уже вказує на цей сервер):
-     certbot --nginx --redirect -d lysmontage.com -d www.lysmontage.com
+     certbot --nginx --redirect -d lys-montage.lviv.ua -d www.lys-montage.lviv.ua
 
 Розклад таймера: systemctl list-timers lys-ig-sync.timer
 DONE
