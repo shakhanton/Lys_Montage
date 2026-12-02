@@ -8,7 +8,7 @@
 
 ```text
 index.html               — уся розмітка сторінки, SEO-теги та JSON-LD (Plumber/HVACBusiness)
-robots.txt, sitemap.xml  — для пошукових систем (домен lysmontage.com)
+robots.txt, sitemap.xml  — для пошукових систем (домен lys-montage.lviv.ua)
 assets/css/styles.css    — стилі, кольорова палітра, адаптивність
 assets/js/main.js        — карусель відгуків (кнопки + клавіатура)
 assets/js/instagram.js   — рендер галереї з Instagram-фіду

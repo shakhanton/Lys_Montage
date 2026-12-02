@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lysmontage.com/sitemap.xml
+Sitemap: https://lys-montage.lviv.ua/sitemap.xml
